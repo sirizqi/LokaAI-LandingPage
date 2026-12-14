@@ -15,6 +15,10 @@ docker compose ps
 
 Buka [beranda](http://localhost:8080/) atau [dokumentasi API](http://localhost:8080/docs). Gunakan `SITE_PORT=8081 docker compose up -d` untuk mengganti port. Compose ini menjalankan Nginx yang menyajikan aset statis.
 
+## Deploy situs ke Coolify
+
+Pilih build pack **Docker Compose** dengan lokasi `/docker-compose.yml`. Arahkan domain ke service `site` pada port internal `80`. Konfigurasi ini memberi akses melalui proxy Coolify. Pemetaan port host untuk pengembangan ada di `docker-compose.override.yml`, yang dimuat oleh Compose saat dijalankan secara lokal tanpa opsi `-f`.
+
 ## Instal aplikasi LokaAI dengan Docker
 
 - Backend (FastAPI) melalui [Product-Knowledge-Dashboard](https://github.com/sirizqi/Product-Knowledge-Dashboard).
